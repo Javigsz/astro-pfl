@@ -1,5 +1,15 @@
 export const projects = [
   {
+    id: 4,
+    title: "Reinforcement programs",
+    description:
+      "Reinforcement programs is a web application that allows teachers from a specific high school to generate a template for students who need reinforcement programs.",
+    image: "/images/Project-4.png",
+    tags: ["React", "Tailwind", "TypeScript"],
+    link: "https://programasderefuerzo.netlify.app",
+    source: "https://github.com/Javigsz/programasderefuerzo",
+  },
+  {
     id: 1,
     title: "Management Board Web",
     description:
@@ -47,15 +57,5 @@ export const projects = [
     image: "/images/Project-3.jpg",
     tags: ["Python", "OpenCV", "Tensorflow", "Keras"],
     source: "https://github.com/Javigsz/TraMazRoc",
-  },
-  {
-    id: 4,
-    title: "Hangman Game",
-    description:
-      "Hangman Game is a web application that allows you to play the classic hangman game. Made for learning purposes.",
-    image: "/images/Project-4.png",
-    tags: ["React", "CSS", "JavaScript"],
-    link: "https://hangman-jgsnz10.netlify.app",
-    source: "https://github.com/Javigsz/react/tree/main/projects/hangman",
   },
 ];
